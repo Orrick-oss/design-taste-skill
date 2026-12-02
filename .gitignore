@@ -1,0 +1,10 @@
+node_modules/
+dist/
+build/
+.next/
+.astro/
+out/
+coverage/
+*.min.js
+*.min.css
+.DS_Store
